@@ -1,0 +1,41 @@
+.titulo {
+    font-family: Arial;
+    font-size: 20px;
+}
+
+.presentacion{
+    font-size: 14px;
+    line-height: 1.6; 
+    color: #333
+}
+
+.menu-navegacion2{
+    color: white;
+    text-align: center;
+    font-size:  30px;
+    padding: 10px;
+    background-color: blue;
+    
+}
+
+.menu-navegacion2 a{
+    color: whitesmoke ;}
+
+.menu-navegacion{
+    color: white;
+    text-align: center;
+    font-size:  30px;
+    padding: 10px;
+    background-color: blue;
+    
+}
+
+.menu-navegacion a{
+    color: whitesmoke ;}
+
+@media (max-whidth: 498px) {
+    .menu-navegacion a{
+    display: block;
+    margin: 10px 0px
+    }
+}
